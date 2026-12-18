@@ -8,7 +8,7 @@ This repository has the installers and release notes. To fly with us, join at [s
 
 ## Download
 
-Get `SovereignAcars-<version>-setup.exe` from the [latest release](https://github.com/InsipidxMoniker/sovereign-acars-releases/releases/latest). Each release page lists what changed and the installer's SHA-256.
+Get `SovereignAcars-<version>-setup.exe` from the [latest release](https://github.com/InsipidxMoniker/sovereign-acars-releases/releases/latest). Each release page lists what changed.
 
 For Windows 10 (version 1809 or later) or 11, 64-bit, with MSFS 2024.
 
