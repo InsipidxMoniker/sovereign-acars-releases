@@ -1,3 +1,5 @@
+<p align="center"><img src="sovereign-airlines-logo.png" alt="Sovereign Airlines" width="480"></p>
+
 # Sovereign ACARS
 
 Sovereign ACARS is Sovereign Airlines' free Windows app. It follows each flight in MSFS 2024 and files the PIREP when you park. Install it on the PC you fly on, then sign in with your pilot ID.
